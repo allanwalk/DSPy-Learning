@@ -1,0 +1,51 @@
+{
+  "classify.predict": {
+    "traces": [],
+    "train": [],
+    "demos": [
+      {
+        "augmented": true,
+        "text": "這個產品真的很棒!",
+        "reasoning": "The text uses positive language (\"真的很棒\") to express satisfaction with the product, indicating a clear positive sentiment.",
+        "sentiment": "positive",
+        "confidence": 0.9
+      },
+      {
+        "augmented": true,
+        "text": "服務態度很差",
+        "reasoning": "The text \"服務態度很差\" directly expresses dissatisfaction with the service attitude, using the strong negative adjective \"很差\" (very bad). The phrase clearly conveys a negative sentiment without ambiguity or contextual complexity.",
+        "sentiment": "negative",
+        "confidence": 0.9
+      }
+    ],
+    "signature": {
+      "instructions": "Given the fields `text`, produce the fields `sentiment`, `confidence`.",
+      "fields": [
+        {
+          "prefix": "Text:",
+          "description": "${text}"
+        },
+        {
+          "prefix": "Reasoning: Let's think step by step in order to",
+          "description": "${reasoning}"
+        },
+        {
+          "prefix": "Sentiment:",
+          "description": "${sentiment}"
+        },
+        {
+          "prefix": "Confidence:",
+          "description": "${confidence}"
+        }
+      ]
+    },
+    "lm": null
+  },
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.10",
+      "dspy": "3.0.2",
+      "cloudpickle": "3.1"
+    }
+  }
+}
